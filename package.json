@@ -1,0 +1,22 @@
+{
+  "name": "call-campaign-simulator",
+  "version": "1.0.0",
+  "description": "Call Campaign Simulator",
+  "main": "dist/solution.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/demo.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "luxon": "^3.4.4"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^20.0.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^5.4.0"
+  }
+}
